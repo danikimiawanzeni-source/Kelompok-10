@@ -12,8 +12,8 @@ Aplikasi web (PHP + MySQL) sesuai dokumen SRS "Sistem Reservasi Lapangan Futsal/
 | Role | Email | Password |
 |---|---|---|
 | Admin | `admin@sewalapang.com` | `password` |
-| Pelanggan | `budi@gmail.com` | `password` |
-| Pelanggan | `siti@gmail.com` | `password` |
+| Pelanggan | `pelanngan1@gmail.com` | `password` |
+| Pelanggan | `pelanggan2@gmail.com` | `password` |
 
 **Ganti password akun admin lewat menu Pengguna** sebelum dipakai sungguhan. Data lapangan dan reservasi bawaan hanya contoh (harga juga contoh), ganti dengan data asli.
 
